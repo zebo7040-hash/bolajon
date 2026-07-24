@@ -1,0 +1,6 @@
+{
+  "name": "Raqamli Ta'lim Ekotizimi (0-5 yosh)",
+  "description": "Erta yoshdagi bolalar uchun intellektual va ma'naviy tarbiya ekotizimi — kunlik badantarbiya, interaktiv darslar va ko'p tilli (Uzbek, English, Russian) platforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
